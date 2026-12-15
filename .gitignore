@@ -1,0 +1,11 @@
+build/
+*.class
+.DS_Store
+__pycache__/
+
+primary-device.json
+*.keystore
+*.jks
+*.key
+*.pem
+*.apk

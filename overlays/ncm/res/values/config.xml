@@ -1,0 +1,11 @@
+<resources>
+    <!-- Lab-only: reserve usb0 for NCM. Matching it in both arrays would let
+         the USB classification win before the NCM classification. -->
+    <string-array name="config_tether_usb_regexs" translatable="false">
+        <item>rndis[0-9]+</item>
+    </string-array>
+    <string-array name="config_tether_ncm_regexs" translatable="false">
+        <item>usb[0-9]+</item>
+        <item>ncm[0-9]+</item>
+    </string-array>
+</resources>
